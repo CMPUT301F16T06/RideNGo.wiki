@@ -1,6 +1,6 @@
 
 Cancel request
--The rider cancel the request he/she posted
+- The rider cancel the request he/she posted
 
 Complete request
 - A driver successfully drove the rider to the end location
@@ -12,7 +12,7 @@ Driver
 - An user who had a car and willing to pickup and drive the rider to a designate address. The driver will get paid on the designation
 
 End location
--A location where the driver drop off the rider and complete the request
+- A location where the driver drop off the rider and complete the request
 
 Offline behaviour
 - What the system will behave when the app cannot connect to internet/server
