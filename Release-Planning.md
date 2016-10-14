@@ -1,5 +1,4 @@
-Release Planning for:
-Monday, 14 November 2016
+##Release Planning for: Monday, 14 November 2016
 
 Use case: 3.01.01
 New user able to sign up for a new account
@@ -44,7 +43,7 @@ Rider and Driver both can view whether rider had confirm the acceptance
 Use case: 2.01.01.03
 Rider and Driver both can see whether the Rider had confirm Driver's request
 
-Release planning for Monday, 28 November 2016
+## Release planning for Monday, 28 November 2016
 
 Use case: 1.07.01
 Rider able to confirm upon completion, such the payment goes to the driver.
