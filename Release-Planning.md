@@ -23,7 +23,7 @@ Use case: 04.02.2
 Driver can browse and search for open request by keyword
 
 Use case: 1.05.01
-Rider able to see the driver¡¯s contact information upon request acceptance
+Rider able to see the driver's contact information upon request acceptance
 
 Use case: 5.01.01, 1.03.01
 Driver accept the request and rider get notified
@@ -32,17 +32,17 @@ Use case: 2.01.01.02
 Rider and Driver both can see whether the Driver had accept the ride request
 
 Use case: 3.03.01
-As a rider, he/she can see the driver¡¯s information upon driver acceptance
-As a driver, he/she can see the rider¡¯s information upon driver acceptance
+As a rider, he/she can see the driver's information upon driver acceptance
+As a driver, he/she can see the rider's information upon driver acceptance
 
 Use case: 1.08.01
-Rider able to confirm driver¡¯s acceptance
+Rider able to confirm driver's acceptance
 
 Use case: 05.03.01, 5.04.01
 Rider and Driver both can view whether rider had confirm the acceptance
 
 Use case: 2.01.01.03
-Rider and Driver both can see whether the Rider had confirm Driver¡¯s request
+Rider and Driver both can see whether the Rider had confirm Driver's request
 
 Release planning for Monday, 28 November 2016
 
@@ -62,10 +62,10 @@ Use case: 8.02.01, 8.03.01
 Rider able to see the request he/she had made. New request will be on hold until connections are back up
 
 Use case: 10.01.01
-Rider able to specify a start and end geo location on a map
+Rider able to specify a start and end geo-location on a map
 
-use case: 10.02.01
-Driver able to view the start and end geo location on map,
+Use case: 10.02.01
+Driver able to view the start and end geo-location on map,
 
 
 
