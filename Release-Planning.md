@@ -3,11 +3,8 @@
 Use case: 3.01.01
 New user able to sign up for a new account
 
-
-
 Use case: 3.02.01
 Current user able to edit the his/her own account information
-
 
 Use case 1.01.01, 1.02.1, 1.06.01
 Rider able to request a ride between two locations and estimate a fair fare to the driver
@@ -65,12 +62,3 @@ Rider able to specify a start and end geo-location on a map
 
 Use case: 10.02.01
 Driver able to view the start and end geo-location on map,
-
-
-
-
-
-
-
-
-
