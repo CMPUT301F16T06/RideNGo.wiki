@@ -3,7 +3,7 @@
 	Use Case: US 01.01.01, US 01.02.01, US 01.06.01
 	Participating Actors: Rider
 	Goal: Make a request and check in list.
-	Triger: User click on 'Post request' button
+	Trigger: User click on 'Post request' button
 	Precondition: User log in as rider.
 	Description: As a rider, I want to request rides between two locations, an estimate of a fair fare to offer to drivers, and see current requests I have open.
 	Basic Flow: 
@@ -17,7 +17,7 @@
 	Use Case: US 01.04.01.01
 	Participating Actors: Rider
 	Goal: Cancel a request
-	Triger: User clicked 'Cancel trip' button.
+	Trigger: User clicked 'Cancel trip' button.
 	Precondition: The request is posted and no driver accepted yet.
 	Description: As a rider, I want to cancel requests.
 	Basic Flow: 
@@ -28,7 +28,7 @@
 	Use Case: US 01.04.01.02
 	Participating Actors: Rider
 	Goal: Cancel a request
-	Triger: User clicked 'Cancel trip' button
+	Trigger: User clicked 'Cancel trip' button
 	Precondition: The request is posted and there's at least one driver accepted.
 	Description: As a rider, I want to cancel requests.
 	Basic Flow: 
@@ -39,7 +39,7 @@
 	Use Case: US 01.05.01
 	Participating Actors: Rider
 	Goal: Contact driver
-	Triger: Rider click on 'Call driver' or 'Email driver'.
+	Trigger: Rider click on 'Call driver' or 'Email driver'.
 	Precondition: Driver accepted the request
 	Description: As a rider, I want to be able to phone or email the driver who accepted a request.
 	Basic Flow: 
@@ -51,7 +51,7 @@
 	Use Case: US 01.07.01
 	Participating Actors: Rider
 	Goal: Confirm completion
-	Triger: User click on 'Complete trip' button
+	Trigger: User click on 'Complete trip' button
 	Precondition: Rider confirm an acceptance from driver.
 	Description: As a rider, I want to confirm the completion of a request and enable payment.
 	Basic Flow: 
@@ -63,7 +63,7 @@
 	Use Case: US 01.08.01
 	Participating Actors: Rider
 	Goal: Confirm acceptance
-	Triger: User click on 'Confirm' button.
+	Trigger: User click on 'Confirm' button.
 	Precondition: At least one driver accept a request.
 	Description: As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.
 	Basic Flow: 
@@ -78,7 +78,7 @@
 	Use Case: US 02.01.01.01
 	Participating Actors: Rider
 	Goal: Check status of requests
-	Triger: NA
+	Trigger: NA
 	Precondition: Rider post request
 	Description: As a rider or driver, I want to see the status of a request that I am involved in.
 	Basic Flow: NA
@@ -87,7 +87,7 @@
 	Use Case: US 02.01.01.02
 	Participating Actors: Rider, Driver
 	Goal: Check status of requests
-	Triger: NA
+	Trigger: NA
 	Precondition:Driver accept a request.
 	Description: As a rider or driver, I want to see the status of a request that I am involved in.
 	Basic Flow: 
@@ -97,7 +97,7 @@
 	Use Case: US 02.01.01.03
 	Participating Actors: Rider, Driver
 	Goal: Check status of requests
-	Triger: NA
+	Trigger: NA
 	Precondition: Rider confirm a acceptance
 	Description: As a rider or driver, I want to see the status of a request that I am involved in.
 	Basic Flow: 
@@ -107,7 +107,7 @@
 	Use Case: US 02.01.01.04
 	Participating Actors: Rider, Driver
 	Goal: Check status of requests
-	Triger: NA
+	Trigger: NA
 	Precondition: Rider complete the trip
 	Description: As a rider or driver, I want to see the status of a request that I am involved in.
 	Basic Flow: 
@@ -118,7 +118,7 @@
 	Use Case: US 03.01.01
 	Participating Actors: All users
 	Goal: Sign up for account
-	Triger: User click on 'Sign up' button
+	Trigger: User click on 'Sign up' button
 	Precondition: NA
 	Description: As a user, I want a profile with a unique username and my contact information.
 	Basic Flow: 
@@ -134,7 +134,7 @@
 	Use Case: US 03.02.01
 	Participating Actors: All users
 	Goal: Edit profile
-	Triger: User click on 'Edit profile' button
+	Trigger: User click on 'Edit profile' button
 	Precondition: The user signed in
 	Description: As a user, I want to edit the contact information in my profile.
 	Basic Flow: 
@@ -145,7 +145,7 @@
 	Use Case: US 03.03.01
 	Participating Actors: Rider, Driver
 	Goal: Retrieve information
-	Triger: NA
+	Trigger: NA
 	Precondition: The user being retrieved is valid
 	Description: As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
 	Basic Flow: 
@@ -158,32 +158,32 @@
 	Use Case: US 04.01.01, US 04.02.01
 	Participating Actors: Driver
 	Goal: Search for requests.
-	Triger: Driver Click on 'Search button'.
+	Trigger: Driver Click on 'Search button'.
 	Precondition:
 	Description: As a driver, I want to browse and search for open requests by geo-location or keyword.
 	Basic Flow: 
 		1. In driver's main page 'search' field, input a location or keyword. 
 		2. Click on 'Search' button
-	Postcondition: The list below should be refreshed and filled with requests which has start points near the input location, or those has description matchs keywords.
+	Postcondition: The list below should be refreshed and filled with requests which has start points near the input location, or those has description matches keywords.
 
 # Accepting
-	Use Case: US 05.01.01, US 01.03.01
+	Use Case: US 05.01.01, US 05.02.01, US 01.03.01
 	Participating Actors: Driver, Rider
 	Goal: Driver accept the request and rider get notified.
-	Triger: Driver search for requests.
+	Trigger: Driver search for requests.
 	Precondition: Requests are available.
-	Description: As a driver,  I want to accept a request I agree with and accept that offered payment upon completion. As a rider, I want to be notified if my request is accepted.
+	Description: As a driver,  I want to accept a request I agree with and accept that offered payment upon completion, and view a list of things I have accepted that are pending, each request with its description, and locations. As a rider, I want to be notified if my request is accepted.
 	Basic Flow: 
 		1. In driver's main page, search for requests by 'Nearby requests' or 'Search'. System returns a list of requests.
 		2. Click on one of the request to get into request information page.
 		3. Click one 'Accept' button.
-	Postcondition: On success, the driver can see the request he accept in 'View trip' page. Rider got a Toast text notification.
+	Postcondition: On success, the driver can see the request he accepted in a list in 'View trip' page. Rider got a Toast text notification.
 
 
 	Use Case: US 05.03.01, US 05.04.01
 	Participating Actors: Driver
 	Goal: Check for confirmation
-	Triger: Driver click on 'Accept' button
+	Trigger: Driver click on 'Accept' button
 	Precondition: Rider pushed requsts
 	Description: As a driver, I want to see if my acceptance was accepted, also I want to be notified.
 	Basic Flow: 
@@ -194,7 +194,7 @@
 	Use Case: US 08.01.01, US 08.04.01
 	Participating Actors: Driver
 	Goal: Accept request while offline
-	Triger: Driver click 'Accept' button
+	Trigger: Driver click 'Accept' button
 	Precondition: Requests available.
 	Description: As an driver, I want to see requests that I already accepted while offline, and I want to accept requests that will be sent once I get connectivity again.
 	Basic Flow: 
@@ -208,7 +208,7 @@
 	Use Case: US 08.02.01, US 08.03.01
 	Participating Actors: Rider
 	Goal: Post request while offline
-	Triger: Rider click 'Post request' button
+	Trigger: Rider click 'Post request' button
 	Precondition: User log in as rider
 	Description: As a rider, I want to see requests that I have made while offline, and make requests that will be sent once I get connectivity again.
 	Basic Flow:
@@ -221,7 +221,7 @@
 	Use Case: US 10.01.01
 	Participating Actors: Rider
 	Goal: Select location from map
-	Triger: Rider click 'Post new request'
+	Trigger: Rider click 'Post new request'
 	Precondition: User log in as rider
 	Description: As a rider, I want to specify a start and end geo locations on a map for a request.
 	Basic Flow: 
@@ -232,7 +232,7 @@
 	Use Case: US 10.02.01
 	Participating Actors: Driver
 	Goal: Check route through map
-	Triger: Driver click 'View trip' button
+	Trigger: Driver click 'View trip' button
 	Precondition: Confirmed trip available
 	Description: As a driver, I want to view start and end geo locations on a map for a request.
 	Basic Flow: 
