@@ -34,7 +34,7 @@
 	Basic Flow: 
 		1. User click on the request in requests list.
 		2. Click on 'Cancel Request' button.
-	Postcondition: On success, the request should disappear from the requests list. Drivers who accepted the request should see the request with a red background in 'View trip' screen. Drivers whod didn't accepted the request should not be able to see this request anymore.
+	Postcondition: On success, the request should disappear from the requests list. Drivers who accepted the request should see the request with a red background in 'View trip' screen. Drivers who didn't accepted the request should not be able to see this request anymore.
 
 	Use Case: US 01.05.01
 	Participating Actors: Rider
@@ -82,7 +82,7 @@
 	Precondition: Rider post request
 	Description: As a rider or driver, I want to see the status of a request that I am involved in.
 	Basic Flow: NA
-	Postcondition: In rider's main page, the request shuold be in the list with a status of 'Waiting for acceptance'
+	Postcondition: In rider's main page, the request should be in the list with a status of 'Waiting for acceptance'
 
 	Use Case: US 02.01.01.02
 	Participating Actors: Rider, Driver
@@ -102,7 +102,7 @@
 	Description: As a rider or driver, I want to see the status of a request that I am involved in.
 	Basic Flow: 
 		NA
-	Postcondition: In rider's main page, the request shuold be in the list with a status of 'Confirmed'. In driver's 'View trip' page, the request should be in the list with a status of 'Confirmed'.
+	Postcondition: In rider's main page, the request should be in the list with a status of 'Confirmed'. In driver's 'View trip' page, the request should be in the list with a status of 'Confirmed'.
 
 	Use Case: US 02.01.01.04
 	Participating Actors: Rider, Driver
@@ -112,7 +112,7 @@
 	Description: As a rider or driver, I want to see the status of a request that I am involved in.
 	Basic Flow: 
 		1. Rider confirmed the completion
-	Postcondition: In rider's main page, the request shuold be in the list with a status of 'Trip Done'. In driver's 'View trip' page, the request should be in the list with a status of 'Trip Done'.
+	Postcondition: In rider's main page, the request should be in the list with a status of 'Trip Done'. In driver's 'View trip' page, the request should be in the list with a status of 'Trip Done'.
 
 # User profile
 	Use Case: US 03.01.01
@@ -184,13 +184,13 @@
 	Participating Actors: Driver
 	Goal: Check for confirmation
 	Trigger: Driver click on 'Accept' button
-	Precondition: Rider pushed requsts
+	Precondition: Rider pushed requests
 	Description: As a driver, I want to see if my acceptance was accepted, also I want to be notified.
 	Basic Flow: 
 		1. Driver click on 'View trip' button and get into accepted requests list.
 	Postcondition: When rider confirmed a acceptance, driver should receive a toast text saying 'New Confirmation received'. Confirmed acceptance should be listed with a status of 'Confirmed'.
 
-# Offline behavior
+# Offline behaviour
 	Use Case: US 08.01.01, US 08.04.01
 	Participating Actors: Driver
 	Goal: Accept request while offline
