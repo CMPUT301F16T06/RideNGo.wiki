@@ -1,5 +1,6 @@
 
 # Requests
+        Name: makeRequest
 	Use Case: US 01.01.01, US 01.02.01, US 01.06.01
 	Participating Actors: Rider
 	Goal: Make a request and check in list.
@@ -14,6 +15,7 @@
 		5. Navigate to rider's main screen.
 	Postcondition: On success, the fare should came out on screen when start and end location is filled up. When get back to main screen, the requests including the one just posted should be posted and shown on rider's requests list.
 
+        Name: cancelRequest1
 	Use Case: US 01.04.01.01
 	Participating Actors: Rider
 	Goal: Cancel a request
@@ -25,6 +27,7 @@
 		2. Click on 'Cancel Request' button.
 	Postcondition: On success, the request should disappear from the requests list and no driver can see it anymore.
 
+        Name: cancelRequest2
 	Use Case: US 01.04.01.02
 	Participating Actors: Rider
 	Goal: Cancel a request
@@ -36,6 +39,7 @@
 		2. Click on 'Cancel Request' button.
 	Postcondition: On success, the request should disappear from the requests list. Drivers who accepted the request should see the request with a red background in 'View trip' screen. Drivers who didn't accepted the request should not be able to see this request anymore.
 
+        Name: contactDriver
 	Use Case: US 01.05.01
 	Participating Actors: Rider
 	Goal: Contact driver
@@ -48,6 +52,7 @@
 		3. Click on 'Call driver' in menu.
 	Postcondition: The phone in android machine should come up and dial the number automatically.
 
+        Name: confirmCompletion
 	Use Case: US 01.07.01
 	Participating Actors: Rider
 	Goal: Confirm completion
@@ -60,6 +65,7 @@
 		3. Click on 'Yes'
 	Postcondition: On success , the status of the request should become 'Trip Done'.
 
+        Name: confirmAcceptance
 	Use Case: US 01.08.01
 	Participating Actors: Rider
 	Goal: Confirm acceptance
@@ -75,6 +81,7 @@
 	Postcondition: The screen should return to rider's main page. The status of the request should become 'On trip'. The driver should see the request with a status of 'Confirmed'.
 
 # Status
+        Name: checkRequests1
 	Use Case: US 02.01.01.01
 	Participating Actors: Rider
 	Goal: Check status of requests
@@ -84,6 +91,7 @@
 	Basic Flow: NA
 	Postcondition: In rider's main page, the request should be in the list with a status of 'Waiting for acceptance'
 
+        Name: checkRequests2
 	Use Case: US 02.01.01.02
 	Participating Actors: Rider, Driver
 	Goal: Check status of requests
@@ -92,8 +100,9 @@
 	Description: As a rider or driver, I want to see the status of a request that I am involved in.
 	Basic Flow: 
 		NA
-	Postcondition: In rider's main page, the request shuold be in the list with a status of 'Accepted'. In driver's 'View trip' page, the request should be in the list with a status of 'Accepted'.
+	Postcondition: In rider's main page, the request should be in the list with a status of 'Accepted'. In driver's 'View trip' page, the request should be in the list with a status of 'Accepted'.
 
+        Name: checkRequests3
 	Use Case: US 02.01.01.03
 	Participating Actors: Rider, Driver
 	Goal: Check status of requests
@@ -104,6 +113,7 @@
 		NA
 	Postcondition: In rider's main page, the request should be in the list with a status of 'Confirmed'. In driver's 'View trip' page, the request should be in the list with a status of 'Confirmed'.
 
+        Name: completeTrip
 	Use Case: US 02.01.01.04
 	Participating Actors: Rider, Driver
 	Goal: Check status of requests
@@ -115,6 +125,7 @@
 	Postcondition: In rider's main page, the request should be in the list with a status of 'Trip Done'. In driver's 'View trip' page, the request should be in the list with a status of 'Trip Done'.
 
 # User profile
+        Name: signUp
 	Use Case: US 03.01.01
 	Participating Actors: All users
 	Goal: Sign up for account
@@ -125,12 +136,12 @@
 		1. Start application and get to log in page.
 		2. Click on 'Sign up' button.
 		3. In 'User name' field input user name.
-		4. In 'Password' field input password.
-		5. In 'Phone number' field and 'E-mail' field input phone number and e-mail.
-		6. Click on 'Register' button.
-		7. Click on 'Edit profile' button in menu.
+		4. In 'Phone number' field and 'E-mail' field input phone number and e-mail.
+		5. Click on 'Register' button.
+		6. Click on 'Edit profile' button in menu.
 	Postcondition: The contact information of the user should be present in relatived fields.
 
+        Name: editProfile
 	Use Case: US 03.02.01
 	Participating Actors: All users
 	Goal: Edit profile
@@ -142,6 +153,7 @@
 		2. Click on 'Save' button.
 	Postcondition: The contact information of the user should be updated. When clicking 'Edit profile' button again new information should be presented in relative fields.
 
+        Name: getContInfo
 	Use Case: US 03.03.01
 	Participating Actors: Rider, Driver
 	Goal: Retrieve information
@@ -155,6 +167,7 @@
 	Postcondition: For a rider, the information of the driver should pop up. For a driver, the information of the rider should be listed below end location field.
 
 # Searching
+        Name: searching
 	Use Case: US 04.01.01, US 04.02.01
 	Participating Actors: Driver
 	Goal: Search for requests.
@@ -167,6 +180,7 @@
 	Postcondition: The list below should be refreshed and filled with requests which has start points near the input location, or those has description matches keywords.
 
 # Accepting
+        Name: acceptRequest
 	Use Case: US 05.01.01, US 05.02.01, US 01.03.01
 	Participating Actors: Driver, Rider
 	Goal: Driver accept the request and rider get notified.
@@ -179,7 +193,7 @@
 		3. Click one 'Accept' button.
 	Postcondition: On success, the driver can see the request he accepted in a list in 'View trip' page. Rider got a Toast text notification.
 
-
+        Name: checkConfirmation
 	Use Case: US 05.03.01, US 05.04.01
 	Participating Actors: Driver
 	Goal: Check for confirmation
@@ -191,6 +205,7 @@
 	Postcondition: When rider confirmed a acceptance, driver should receive a toast text saying 'New Confirmation received'. Confirmed acceptance should be listed with a status of 'Confirmed'.
 
 # Offline behaviour
+        Name: offlineAccepting
 	Use Case: US 08.01.01, US 08.04.01
 	Participating Actors: Driver
 	Goal: Accept request while offline
@@ -204,7 +219,7 @@
 		4. Driver's network online.
 	Postcondition: The accepted trips should be listed on screen with a status of 'No network available, retrying'. The request should be accepted once the network is available as long as the status of request is not 'Confirmed' or 'Trip done'.
 
-
+        Name: offlineRequesting
 	Use Case: US 08.02.01, US 08.03.01
 	Participating Actors: Rider
 	Goal: Post request while offline
@@ -218,6 +233,7 @@
 	Postcondition: The request should be in list, while the network is offline, the request should have a status of 'Not sent'. The request should be posted once the network is available and the status should change to 'Waiting for acceptance'.
 
 # Location
+        Name: selectFromMap
 	Use Case: US 10.01.01
 	Participating Actors: Rider
 	Goal: Select location from map
@@ -229,6 +245,7 @@
 		2. Choose 'Choose from map' for start and end location.
 	Postcondition: Geo-location of the rider's choice should become start location and end location.
 
+        Name: checkThroughMap
 	Use Case: US 10.02.01
 	Participating Actors: Driver
 	Goal: Check route through map
