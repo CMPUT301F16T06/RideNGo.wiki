@@ -1,4 +1,4 @@
-##Release Planning for: Monday, 14 November 2016
+##Release Planning for: Monday, 31 October 2016
 
 Use case: 3.01.01
 - New user able to sign up for a new account
@@ -15,6 +15,7 @@ Use case: 2.01.01.01
 Use case: 1.04.01.01, 1.04.01.02
 - Rider able to cancel the ride request
 
+##Release Planning for: Monday, 7 November 2016
 Use case: 04.02.2
 - Driver can browse and search for open request by keyword
 
@@ -27,6 +28,7 @@ Use case: 5.01.01, 1.03.01
 Use case: 2.01.01.02
 - Rider and Driver both can see whether the Driver had accept the ride request
 
+##Release Planning for: Monday, 14 November 2016
 Use case: 3.03.01
 - As a rider, he/she can see the driver's information upon driver acceptance
 As a driver, he/she can see the rider's information upon driver acceptance
@@ -40,8 +42,7 @@ Use case: 05.03.01, 5.04.01
 Use case: 2.01.01.03
 - Rider and Driver both can see whether the Rider had confirm Driver's request
 
-## Release planning for Monday, 28 November 2016
-
+## Release planning for Monday, 21 November 2016
 Use case: 1.07.01
 - Rider able to confirm upon completion, such the payment goes to the driver.
 
@@ -51,6 +52,7 @@ Use case: 2.01.01.04
 Use case: 04.02.2
 - Driver can browse and search for open request by geo-location
 
+## Release planning for Monday, 28 November 2016
 Use case: 8.01.01, 08.04.01
 - Drive able to see the accepted request even connection are down
 
