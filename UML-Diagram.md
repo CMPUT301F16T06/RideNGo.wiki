@@ -1,1 +1,1 @@
-a
+![](https://github.com/CMPUT301F16T06/RideNGo/blob/master/doc/UML/Class_UML_Diagram.png)
