@@ -16,6 +16,7 @@ Use case: 1.04.01.01, 1.04.01.02
 - Rider able to cancel the ride request
 
 ##Release Planning for: Monday, 7 November 2016
+Configure map plug-in
 Use case: 04.02.2
 - Driver can browse and search for open request by keyword
 
