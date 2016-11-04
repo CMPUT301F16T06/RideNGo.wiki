@@ -41,7 +41,7 @@ Use case: 05.03.01, 5.04.01
 - Rider and Driver both can view whether rider had confirm the acceptance
 
 Use case: 2.01.01.03
-- Rider and Driver both can see whether the Rider had confirm Driver's request
+- Rider and Driver both can see whether the Rider had confirm Driver's acceptance
 
 ## Release planning for Monday, 21 November 2016
 Use case: 1.07.01
