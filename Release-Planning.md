@@ -38,7 +38,7 @@ Use case: 1.08.01
 - Rider able to confirm driver's acceptance
 
 Use case: 05.03.01, 5.04.01
-- Rider and Driver both can view whether rider had confirm the acceptance
+- Driver can view whether rider had confirm the acceptance
 
 Use case: 2.01.01.03
 - Rider and Driver both can see whether the Rider had confirm Driver's acceptance
