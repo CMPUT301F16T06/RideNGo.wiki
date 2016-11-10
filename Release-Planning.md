@@ -23,8 +23,8 @@ Use case: 04.02.2
 Use case: 1.05.01
 - Rider able to see the driver's contact information upon request acceptance
 
-Use case: 5.01.01, 1.03.01
-- Driver accept the request and rider get notified
+Use case: 2.01.01.04
+- Rider and Driver can see whether the trip are completed or not
 
 Use case: 2.01.01.02
 - Rider and Driver both can see whether the Driver had accept the ride request
@@ -47,8 +47,8 @@ Use case: 2.01.01.03
 Use case: 1.07.01
 - Rider able to confirm upon completion, such the payment goes to the driver.
 
-Use case: 2.01.01.04
-- Rider and Driver can see whether the trip are completed or not
+Use case: 5.01.01, 1.03.01
+- Driver accept the request and rider get notified
 
 Use case: 04.02.2
 - Driver can browse and search for open request by geo-location
