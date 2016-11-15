@@ -80,6 +80,20 @@
 		5. Click on 'Confirm acceptance'.
 	Postcondition: The screen should return to rider's main page. The status of the request should become 'On trip'. The driver should see the request with a status of 'Confirmed'.
 
+	Name: getVehicleInfo
+	Use Case: 01.09.01
+	Participating Actors: Rider
+	Goal: See vehicle information
+	Trigger: Rider click on a driver in accepted list.
+	Precondition: Driver accept the request rider posted.
+	Description: As a rider, I should see a description of the driver's vehicle.
+	Basic Flow: 
+	        1. Rider post a request. (US 01.01.01)
+                2. At least 1 driver accept the request. (US 01.03.01)
+                3. Rider click on the request.
+                4. Rider click on one of the drivers.
+	Postcondition: Rider should see the driver's vehicle information in the pop up dialog box.
+
 # Status
 	Name: checkRequests1
 	Use Case: US 02.01.01.01
