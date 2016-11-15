@@ -180,6 +180,19 @@
 		3. In driver's main page, click on 'View trip' button, then click on the request in list.
 	Postcondition: For a rider, the information of the driver should pop up. For a driver, the information of the rider should be listed below end location field.
 
+	Name: editVehicleInfo
+	Use Case: 03.04.01
+	Participating Actors: Driver
+	Goal: Edit the information of vehicle.
+	Trigger: User click on 'Sign up' or 'Edit profile' button.
+	Precondition: The user is in edit profile page.
+	Description: As a driver, in my profile I can provide details about the vehicle I drive.
+	Basic Flow: 
+	    1. Driver Click on 'Sign up' or 'Edit profile' button to get into edit profile page.
+            2. Input vehicle information in corresponding fields.
+            3. Click on 'Save' button
+	Postcondition: The contact information of the user should be updated. When clicking 'Edit profile' button again new information should be presented in relative fields.
+
 # Searching
 	Name: searching
 	Use Case: US 04.01.01, US 04.02.01
