@@ -206,6 +206,20 @@
 		2. Click on 'Search' button
 	Postcondition: The list below should be refreshed and filled with requests which has start points near the input location, or those has description matches keywords.
 
+	Name: resultFilter
+	Use Case: 04.03.01
+	Participating Actors: Driver
+	Goal: Filter requests.
+	Trigger: Driver
+	Precondition: Driver searches requests
+	Description: As a driver, I should be able filter request searches by price per KM and price.
+	Basic Flow: 
+	    	1. Driver searches requests by geo-location or keyword.
+	    	2. Click on 'Filter' menu.
+	    	3. Select the way driver want to filter the result.
+	    	4. Click on 'OK' button.
+	Postcondition: The results should be sorted by the way driver wants.
+
 # Accepting
 	Name: acceptRequest
 	Use Case: US 05.01.01, US 05.02.01, US 01.03.01
