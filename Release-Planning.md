@@ -57,6 +57,12 @@ Use case: 03.04.01
 - Driver provide details about vehicle they drive in their profile.
 
 ## Release planning for Monday, 28 November 2016
+Use case: 1.10.01
+- Rider able to see summary rating of the drivers who accepted their offers
+
+Use case: 1.11.01
+- Rider able to rate driver for his/her service (1-5)
+
 Use case: 04.03.01
 - Driver able to filter request searches by price per KM and price
 
