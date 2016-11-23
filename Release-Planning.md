@@ -64,7 +64,7 @@ Use case: 04.02.2
 - Driver can browse and search for open request by geo-location
 
 Use case: 8.01.01, 08.04.01
-- Drive able to see the accepted request even connection are down
+- Driver able to see the accepted request even when connections are down
 
 Use case: 8.02.01, 8.03.01
 - Rider able to see the request he/she had made. New request will be on hold until connections are back up
@@ -73,4 +73,4 @@ Use case: 10.01.01
 - Rider able to specify a start and end geo-location on a map
 
 Use case: 10.02.01
-- Driver able to view the start and end geo-location on map,
+- Driver able to view the start and end geo-location on map
