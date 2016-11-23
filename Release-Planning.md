@@ -50,10 +50,17 @@ Use case: 1.07.01
 Use case: 5.01.01, 1.03.01
 - Driver accept the request and rider get notified
 
+Use case: 1.09.01
+- Rider able to see description of the driver's vehicle.
+
+Use case: 03.04.01
+- Driver provide details about vehicle they drive in their profile.
+
+## Release planning for Monday, 28 November 2016
+
 Use case: 04.02.2
 - Driver can browse and search for open request by geo-location
 
-## Release planning for Monday, 28 November 2016
 Use case: 8.01.01, 08.04.01
 - Drive able to see the accepted request even connection are down
 
