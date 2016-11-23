@@ -57,6 +57,8 @@ Use case: 03.04.01
 - Driver provide details about vehicle they drive in their profile.
 
 ## Release planning for Monday, 28 November 2016
+Use case: 04.03.01
+- Driver able to filter request searches by price per KM and price
 
 Use case: 04.02.2
 - Driver can browse and search for open request by geo-location
