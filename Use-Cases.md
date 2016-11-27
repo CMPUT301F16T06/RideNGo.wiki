@@ -81,7 +81,7 @@
 	Postcondition: The screen should return to rider's main page. The status of the request should become 'On trip'. The driver should see the request with a status of 'Confirmed'.
 
 	Name: getVehicleInfo
-	Use Case: 01.09.01
+	Use Case: US 01.09.01
 	Participating Actors: Rider
 	Goal: See vehicle information
 	Trigger: Rider click on a driver in accepted list.
@@ -93,6 +93,34 @@
                 3. Rider click on the request.
                 4. Rider click on one of the drivers.
 	Postcondition: Rider should see the driver's vehicle information in the pop up dialog box.
+
+        Name: checkDriverRating
+	Use Case: US 01.10.01
+	Participating Actors: Rider
+	Goal: Check driver's rating
+	Trigger: Click on a driver who accepted rider's request.
+	Precondition: At least one driver accept the request rider posted.
+	Description: As a rider, I want to see some summary rating of the drivers who accepted my offers.
+	Basic Flow: 
+	        1. Rider post a request. (US 01.01.01)
+                2. At least 1 driver accept the request. (US 01.03.01)
+                3. Rider click on the request.
+                4. Rider click on one of the drivers.
+	Postcondition:The rider should be able to see the average rating of driver shown on dialog box.
+
+        Use Case: US 01.11.01
+	Participating Actors: Rider
+	Goal: Rate a driver
+	Trigger: Click on "Trip finished!" button.
+	Precondition: Rider confirmed a driver for request.
+	Description: As a rider, I want to rate a driver for his/her service (1-5).
+	Basic Flow: 
+	        1. Rider post a request. (US 01.01.01)
+                2. At least 1 driver accept the request. (US 01.03.01)
+                3. Rider confirm a driver (US 01.08.01) 
+                4. Rider click on "Trip finished!" button, a dialog box popped up.
+                5. Rider select star for rating and click on "Rate driver" button.
+	Postcondition: The driver should receive a rate and for the following requests he accept, the riders should be able to check his new rating.
 
 # Status
 	Name: checkRequests1
