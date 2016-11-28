@@ -12,6 +12,6 @@ Accessed November 24:
 http://stackoverflow.com/questions/23587314/how-to-sort-an-array-and-keep-track-of-the-index-in-java  
   
 Google Maps API  
-Accessed November 7  
+Accessed November 7:  
 https://developers.google.com/maps/documentation/android-api/start  
 
