@@ -79,4 +79,18 @@ Use case: 10.01.01
 - Rider able to specify a start and end geo-location on a map
 
 Use case: 10.02.01
-- Driver able to view the start and end geo-location on map
+- Driver able to view the start and end geo-location on map  
+
+## Release planning for Wednesday, 7 December 2016  
+(Future use cases)  
+Use case 3.05.01  
+- As a user, I want a unique password  
+
+Use case 4.06.01  
+- As a driver, I want to search nearby but with the option of certain distances  
+
+Use case 1.12.01  
+- As a rider, I want to specify at what time I wished to be picked up  
+
+Use case 5.05.01  
+- As a rider, I can pay online instead of cash
